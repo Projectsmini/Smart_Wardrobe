@@ -1,0 +1,32 @@
+[29-May-2026 14:58:24 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Undefined constant PDO::MYSQL_ATTR_INIT_COMMAND in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php:27
+Stack trace:
+#0 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php(47): Database->__construct()
+#1 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Auth.php(15): Database::getInstance()
+#2 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\index.php(6): Auth->__construct()
+#3 {main}
+  thrown in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 27
+[29-May-2026 15:02:44 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Undefined constant PDO::MYSQL_ATTR_INIT_COMMAND in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php:27
+Stack trace:
+#0 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php(47): Database->__construct()
+#1 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Auth.php(15): Database::getInstance()
+#2 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\index.php(6): Auth->__construct()
+#3 {main}
+  thrown in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 27
+[29-May-2026 15:35:02 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 30
+[29-May-2026 15:35:03 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 30
+[29-May-2026 15:38:29 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 30
+[29-May-2026 15:38:31 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 30
+[29-May-2026 15:44:57 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 30
+[29-May-2026 15:48:59 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'DELIMITER //
+
+-- Procedure: Mark outfit as worn
+CREATE PROCEDURE `sp_mark_outfit' at line 5 in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\setup.php:66
+Stack trace:
+#0 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\setup.php(66): mysqli->next_result()
+#1 C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\setup.php(18): setupWithMysqli()
+#2 {main}
+  thrown in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\setup.php on line 66
+[29-May-2026 15:50:12 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 36
+[29-May-2026 15:50:13 Asia/Kolkata] PHP Deprecated:  Constant PDO::MYSQL_ATTR_INIT_COMMAND is deprecated since 8.5, use Pdo\Mysql::ATTR_INIT_COMMAND instead in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\classes\Database.php on line 36
+[29-May-2026 15:58:02 Asia/Kolkata] PHP Deprecated:  Function finfo_close() is deprecated since 8.5, as finfo objects are freed automatically in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\config.php on line 224
+[30-May-2026 12:07:39 Asia/Kolkata] PHP Deprecated:  Function finfo_close() is deprecated since 8.5, as finfo objects are freed automatically in C:\Users\vhars\OneDrive\Desktop\DDCO\Smart_Wardrobe\smartwardrobe\includes\config.php on line 224
